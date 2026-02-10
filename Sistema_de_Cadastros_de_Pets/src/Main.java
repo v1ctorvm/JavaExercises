@@ -3,11 +3,11 @@ import java.util.Scanner;
 public class Main {
 
     Scanner sc = new Scanner(System.in);
-    int escolha;
+    String escolha;
 
-    static void main() {
+    void main() {
 
-
+        menu();
 
 
 
@@ -25,23 +25,30 @@ public class Main {
                 [6] - Sair""");
         System.out.print("Digite sua Escolha: ");
 
-        escolha = sc.nextInt();
+        escolha = sc.nextLine();
 
-        switch (escolha) {
+        int opcao;
+        try {
+            opcao = Integer.parseInt(escolha);
+        } catch (Exception e) {
+            opcao = 0;
+        }
+
+        switch (opcao) {
             case 1, 2, 3, 4, 5: {
                 System.out.println("-=-=-=-==-=-=--==-=-=---=-=-=-=-");
-                return escolha;
+                return opcao;
             }
             case 6: {
                 System.out.println("Saindo...");
                 break;
             }
             default: {
-                System.out.println("Escolha errada otario.");
+                System.out.println("Escolha errada.");
+                System.out.println("-=-=-=-==-=-=--==-=-=---=-=-=-=-");
                 menu();
             }
         }
-
         return 0;
     }
 }
