@@ -1,3 +1,6 @@
+import java.io.BufferedReader;
+import java.io.FileReader;
+import java.io.IOException;
 import java.util.Scanner;
 
 public class Main {
@@ -5,17 +8,24 @@ public class Main {
     Scanner sc = new Scanner(System.in);
     String escolha;
 
-    void main() {
+
+     void main() throws IOException {
 
         menu();
 
+        try (FileReader reader = new FileReader("/Users/victormatheus/IdeaProjects/JavaExercises/Sistema_de_Cadastros_de_Pets/src/formulario.txt")) {
+            BufferedReader br = new BufferedReader(reader);
 
-
-
+            String line;
+            while ((line = br.readLine()) != null) {
+                System.out.println(line);
+                sc.nextLine();
+            }
+        }
 
     }
 
-    public int menu() {
+    public void menu() {
         System.out.println("""
                 [1] - Cadastrar novo Pet
                 [2] - Alterar dados de algum Pet
@@ -37,7 +47,7 @@ public class Main {
         switch (opcao) {
             case 1, 2, 3, 4, 5: {
                 System.out.println("-=-=-=-==-=-=--==-=-=---=-=-=-=-");
-                return opcao;
+                return;
             }
             case 6: {
                 System.out.println("Saindo...");
@@ -49,6 +59,5 @@ public class Main {
                 menu();
             }
         }
-        return 0;
     }
 }
