@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/JavaExercises.iml" filepath="$PROJECT_DIR$/JavaExercises.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Sistema_de_Cadastros_de_Pets/Sistema_de_Cadastros_de_Pets.iml" filepath="$PROJECT_DIR$/Sistema_de_Cadastros_de_Pets/Sistema_de_Cadastros_de_Pets.iml" />
+    </modules>
+  </component>
+</project>
