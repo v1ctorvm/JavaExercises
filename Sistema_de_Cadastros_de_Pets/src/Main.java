@@ -1,3 +1,6 @@
+import domain.model.Pet;
+import domain.validators.PetValidator;
+
 import java.io.BufferedReader;
 import java.io.FileReader;
 import java.io.IOException;
@@ -13,7 +16,13 @@ public class Main {
 
         menu();
 
-        try (FileReader reader = new FileReader("/Users/victormatheus/IdeaProjects/JavaExercises/Sistema_de_Cadastros_de_Pets/src/formulario.txt")) {
+         System.out.println("Digite seu nome: ");
+         String nome = sc.nextLine();
+         Pet pet = new Pet();
+         pet.setNome(nome);
+         PetValidator.validate(pet);
+
+        try (FileReader reader = new FileReader("Sistema_de_Cadastros_de_Pets/src/formulario.txt")) {
             BufferedReader br = new BufferedReader(reader);
 
             String line;
@@ -22,6 +31,8 @@ public class Main {
                 sc.nextLine();
             }
         }
+
+
 
     }
 

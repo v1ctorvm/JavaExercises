@@ -1,6 +1,6 @@
-package domain;
+package domain.model;
 
-public class PetAdress {
+public class PetAddress {
     String number;
     String street;
     String city;
