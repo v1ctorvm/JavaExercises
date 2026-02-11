@@ -21,8 +21,10 @@ public class PetValidator {
         }
     }
 
-    private static void validateAge(int age){
-
+    private static void validateAge(Integer age){
+        if (age <= 0 || age > 60){
+            throw new IllegalArgumentException("Incorrect Age");
+        }
     }
 
 }
